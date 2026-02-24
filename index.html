@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clase 41: Enfrentando la Burocracia - Pasaporte Italiano</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f0f2f5;
+            color: #333;
+            line-height: 1.7;
+        }
+        .header-gradient {
+            background: linear-gradient(90deg, #008C45 0%, #F4F5F0 50%, #CD212A 100%);
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            background-color: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        }
+        th, td {
+            border: 1px solid #e5e7eb;
+            padding: 12px;
+            text-align: left;
+            vertical-align: middle;
+        }
+        th {
+            background-color: #008C45;
+            color: white;
+            font-weight: 600;
+            text-transform: uppercase;
+            font-size: 0.75rem;
+            letter-spacing: 0.05em;
+        }
+        tr:nth-child(even) {
+            background-color: #f9fafb;
+        }
+        .ipa {
+            font-family: monospace;
+            color: #3498db;
+            font-weight: bold;
+        }
+        .pronuncia-guia {
+            font-style: italic;
+            color: #666;
+            font-size: 0.85em;
+            display: block;
+        }
+        .audio-btn {
+            background: none;
+            border: none;
+            cursor: pointer;
+            font-size: 1.2em;
+            color: #3498db;
+            transition: transform 0.2s;
+            padding: 2px;
+            display: inline-flex;
+            align-items: center;
+        }
+        .audio-btn:hover {
+            transform: scale(1.2);
+        }
+        .nota-gramatical, .bloco-cultural {
+            background: #fdfbeA;
+            border-left: 5px solid #008C45;
+            padding: 20px;
+            margin: 25px 0;
+            border-radius: 0 8px 8px 0;
+        }
+        .nota-dica {
+            background: #fff0f1;
+            border-left: 5px solid #CD212A;
+            padding: 20px;
+            margin: 25px 0;
+            border-radius: 0 8px 8px 0;
+        }
+        .gabarito-oculto {
+            background-color: #b21b22;
+            color: #b21b22;
+            border-radius: 4px;
+            padding: 2px 6px;
+            font-weight: bold;
+            transition: all 0.3s;
+            cursor: pointer;
+            user-select: none;
+        }
+        .gabarito-oculto:hover {
+            background-color: #fff0f1;
+            color: #b21b22;
+        }
+        .gabarito-section {
+            background-color: #fff8e1;
+            border: 1px solid #ffecb3;
+            padding: 20px;
+            margin-top: 40px;
+            border-radius: 8px;
+        }
+        .traduccion-pequena {
+            font-size: 0.8em;
+            color: #666;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body class="p-4 md:p-8">
+
+    <!-- BOTÓN VOLVER -->
+    <div class="max-w-6xl mx-auto mb-6">
+        <a href="https://espaco-liberdade.github.io/ESP-ITA" class="inline-flex items-center text-[#3498db] font-semibold hover:underline">
+            ← Volver al Menú
+        </a>
+    </div>
+
+    <!-- TÍTULO PRINCIPAL -->
+    <header class="max-w-6xl mx-auto mb-10 text-center">
+        <div class="header-gradient p-1 rounded-lg shadow-lg">
+            <div class="bg-white p-6 rounded-md">
+                <h1 class="text-3xl md:text-4xl font-bold text-gray-800 uppercase tracking-tight">
+                    📘 Clase 41: Enfrentando la Burocracia 🇮🇹<br>
+                    <span class="text-2xl text-gray-500 font-normal">(Affrontare la Burocrazia)</span>
+                </h1>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto space-y-12">
+        
+        <!-- 1. INTRODUCCIÓN -->
+        <section class="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-gray-100">
+            <h2 class="text-2xl font-bold text-[#005a2c] border-b-2 border-[#CD212A] pb-2 mb-6">1. Introducción</h2>
+            <div class="space-y-4 text-gray-700 leading-relaxed text-justify">
+                <p><em>¡Benvenuto/a al Modulo 5! <span class="traduccion-pequena">(¡Bienvenido/a al Módulo 5!)</span></em> Iniciamos nuestra etapa final con un tema práctico e inevitable para quien busca la ciudadanía: la burocracia.</p>
+                <p>Para navegar por este mundo de documentos y procesos, necesitamos un italiano preciso y sofisticado. En esta clase, aprenderemos a expresar dudas, esperanzas y opiniones sobre eventos que ya han sucedido, usando el <strong>Congiuntivo Passato</strong> (Pretérito Perfecto de Subjuntivo). Junto con un vocabulario burocrático específico, esta herramienta gramatical te permitirá comunicarte con claridad y formalidad en oficinas públicas. Dominar el subjuntivo del pasado es una marca de un hablante verdaderamente avanzado. <em>¡Spero che tu abbia studiato, perché iniziamo! <span class="traduccion-pequena">(¡Espero que hayas estudiado, porque empezamos!)</span></em></p>
+            </div>
+        </section>
+
+        <!-- 2. VOCABULARIO CLAVE -->
+        <section class="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-gray-100">
+            <h2 class="text-2xl font-bold text-[#005a2c] border-b-2 border-[#CD212A] pb-2 mb-6 text-center md:text-left">2. Vocabulario clave: Documentos y Procesos</h2>
+            <div class="overflow-x-auto">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Italiano + Audio</th>
+                            <th>Traducción / Pronunciación</th>
+                            <th>Italiano + Audio</th>
+                            <th>Traducción / Pronunciación</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><div class="flex items-center justify-between font-bold">La burocrazia <button class="audio-btn" onclick="playAudio('La burocrazia')">🔊</button></div></td>
+                            <td>La burocracia<br><span class="ipa">/la bu.ro.kratˈtsi.a/</span><br><span class="pronuncia-guia">(La bu-ro-cra-TSÍ-a)</span></td>
+                            <td><div class="flex items-center justify-between font-bold">La scadenza <button class="audio-btn" onclick="playAudio('La scadenza')">🔊</button></div></td>
+                            <td>El plazo / vencimiento<br><span class="ipa">/la skaˈdɛn.tsa/</span><br><span class="pronuncia-guia">(La sca-DÊN-tsa)</span></td>
+                        </tr>
+                        <tr>
+                            <td><div class="flex items-center justify-between font-bold">L'ufficio anagrafe <button class="audio-btn" onclick="playAudio('Lufficio anagrafe')">🔊</button></div></td>
+                            <td>La oficina de registro civil<br><span class="ipa">/lufˈfi.tʃo aˈna.ɡra.fe/</span><br><span class="pronuncia-guia">(Luf-FÍ-tcho a-NÁ-gra-fe)</span></td>
+                            <td><div class="flex items-center justify-between font-bold">Il permesso di soggiorno <button class="audio-btn" onclick="playAudio('Il permesso di soggiorno')">🔊</button></div></td>
+                            <td>El permiso de residencia<br><span class="ipa">/il perˈmes.so di sodˈdʒor.no/</span><br><span class="pronuncia-guia">(Il per-MÉS-so di so-DJÓR-no)</span></td>
+                        </tr>
+                        <tr>
+                            <td><div class="flex items-center justify-between font-bold">Il comune <button class="audio-btn" onclick="playAudio('Il comune')">🔊</button></div></td>
+                            <td>El ayuntamiento / municipalidad<br><span class="ipa">/il koˈmu.ne/</span><br><span class="pronuncia-guia">(Il co-MÚ-ne)</span></td>
+                            <td><div class="flex items-center justify-between font-bold">La carta d'identità <button class="audio-btn" onclick="playAudio('La carta didentità')">🔊</button></div></td>
+                            <td>El carnet de identidad<br><span class="ipa">/la ˈkar.ta di.den.tiˈta/</span><br><span class="pronuncia-guia">(La CÁR-ta di-den-ti-TÁ)</span></td>
+                        </tr>
+                        <tr>
+                            <td><div class="flex items-center justify-between font-bold">La questura <button class="audio-btn" onclick="playAudio('La questura')">🔊</button></div></td>
+                            <td>La comisaría de policía<br><span class="ipa">/la kweˈstu.ra/</span><br><span class="pronuncia-guia">(La ques-TÚ-ra)</span></td>
+                            <td><div class="flex items-center justify-between font-bold">Il codice fiscale <button class="audio-btn" onclick="playAudio('Il codice fiscale')">🔊</button></div></td>
+                            <td>El código fiscal (NIF/DNI)<br><span class="ipa">/il ˈkɔ.di.tʃe fiˈska.le/</span><br><span class="pronuncia-guia">(Il CÓ-di-tche fis-CÁ-le)</span></td>
+                        </tr>
+                        <tr>
+                            <td><div class="flex items-center justify-between font-bold">Il certificato <button class="audio-btn" onclick="playAudio('Il certificato')">🔊</button></div></td>
+                            <td>El certificado<br><span class="ipa">/il tʃer.ti.fiˈka.to/</span><br><span class="pronuncia-guia">(Il tcher-ti-fi-CÁ-to)</span></td>
+                            <td><div class="flex items-center justify-between font-bold">La pratica <button class="audio-btn" onclick="playAudio('La pratica')">🔊</button></div></td>
+                            <td>El trámite / expediente<br><span class="ipa">/la ˈpra.ti.ka/</span><br><span class="pronuncia-guia">(La PRÁ-ti-ca)</span></td>
+                        </tr>
+                        <tr>
+                            <td><div class="flex items-center justify-between font-bold">La domanda <button class="audio-btn" onclick="playAudio('La domanda')">🔊</button></div></td>
+                            <td>La solicitud / petición<br><span class="ipa">/la doˈman.da/</span><br><span class="pronuncia-guia">(La do-MÁN-da)</span></td>
+                            <td><div class="flex items-center justify-between font-bold">Richiedere <button class="audio-btn" onclick="playAudio('Richiedere')">🔊</button></div></td>
+                            <td>Solicitar<br><span class="ipa">/riˈkjɛ.de.re/</span><br><span class="pronuncia-guia">(Ri-QUIÉ-de-re)</span></td>
+                        </tr>
+                        <tr>
+                            <td><div class="flex items-center justify-between font-bold">Il modulo <button class="audio-btn" onclick="playAudio('Il modulo')">🔊</button></div></td>
+                            <td>El formulario<br><span class="ipa">/il ˈmɔ.du.lo/</span><br><span class="pronuncia-guia">(Il MÓ-du-lo)</span></td>
+                            <td><div class="flex items-center justify-between font-bold">Compilare <button class="audio-btn" onclick="playAudio('Compilare')">🔊</button></div></td>
+                            <td>Rellenar / Completar<br><span class="ipa">/kom.piˈla.re/</span><br><span class="pronuncia-guia">(Com-pi-LÁ-re)</span></td>
+                        </tr>
+                        <tr>
+                            <td><div class="flex items-center justify-between font-bold">La firma <button class="audio-btn" onclick="playAudio('La firma')">🔊</button></div></td>
+                            <td>La firma<br><span class="ipa">/la ˈfir.ma/</span><br><span class="pronuncia-guia">(La FÍR-ma)</span></td>
+                            <td><div class="flex items-center justify-between font-bold">Presentare <button class="audio-btn" onclick="playAudio('Presentare')">🔊</button></div></td>
+                            <td>Presentar / Entregar<br><span class="ipa">/pre.zenˈta.re/</span><br><span class="pronuncia-guia">(Pre-zen-TÁ-re)</span></td>
+                        </tr>
+                        <tr>
+                            <td><div class="flex items-center justify-between font-bold">Lo sportello <button class="audio-btn" onclick="playAudio('Lo sportello')">🔊</button></div></td>
+                            <td>La ventanilla<br><span class="ipa">/lo sporˈtɛl.lo/</span><br><span class="pronuncia-guia">(Lo spor-TÉL-lo)</span></td>
+                            <td><div class="flex items-center justify-between font-bold">Valido/a <button class="audio-btn" onclick="playAudio('Valido')">🔊</button></div></td>
+                            <td>Válido/a<br><span class="ipa">/ˈva.li.do/</span><br><span class="pronuncia-guia">(VÁ-li-do)</span></td>
+                        </tr>
+                        <tr>
+                            <td><div class="flex items-center justify-between font-bold">Il funzionario <button class="audio-btn" onclick="playAudio('Il funzionario')">🔊</button></div></td>
+                            <td>El funcionario<br><span class="ipa">/il fun.tsjoˈna.rjo/</span><br><span class="pronuncia-guia">(Il fun-tsio-NÁ-rio)</span></td>
+                            <td><div class="flex items-center justify-between font-bold">Scaduto/a <button class="audio-btn" onclick="playAudio('Scaduto')">🔊</button></div></td>
+                            <td>Caducado/a / Vencido/a<br><span class="ipa">/skaˈdu.to/</span><br><span class="pronuncia-guia">(Sca-DÚ-to)</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- 3. GRAMÁTICA ESENCIAL -->
+        <section class="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-gray-100">
+            <h2 class="text-2xl font-bold text-[#005a2c] border-b-2 border-[#CD212A] pb-2 mb-6 uppercase">3. Gramática Esencial</h2>
+            
+            <div class="nota-gramatical">
+                <h4 class="font-bold text-lg mb-4 text-[#005a2c]">💡 Il Congiuntivo Passato</h4>
+                <p class="mb-4">El Congiuntivo Passato es el tiempo compuesto del subjuntivo. Se usa después de las mismas expresiones que piden el Congiuntivo Presente (<em>penso che, spero che, è possibile che...</em>), pero con una diferencia crucial: la acción en la frase subordinada sucedió <strong>antes</strong> que la acción en la frase principal.</p>
+                
+                <h5 class="font-bold mb-2">¿Cómo se forma el Congiuntivo Passato?</h5>
+                <p class="mb-4 text-sm">La fórmula es muy parecida a la del Passato Prossimo. La diferencia es que el verbo auxiliar está en <strong>CONGIUNTIVO PRESENTE</strong>.</p>
+                <p class="mb-4 font-mono bg-gray-50 p-1 rounded inline-block text-sm">Fórmula: [ Auxiliar ESSERE o AVERE en Congiuntivo Presente ] + [ Participio Pasado ]</p>
+                
+                <div class="overflow-x-auto mb-6">
+                    <table class="text-sm w-1/2">
+                        <thead><tr><th>Persona</th><th>AVERE (Congiuntivo)</th><th>ESSERE (Congiuntivo)</th></tr></thead>
+                        <tbody>
+                            <tr><td>(che) io</td><td><strong>abbia</strong></td><td><strong>sia</strong></td></tr>
+                            <tr><td>(che) tu</td><td><strong>abbia</strong></td><td><strong>sia</strong></td></tr>
+                            <tr><td>(che) lui/lei</td><td><strong>abbia</strong></td><td><strong>sia</strong></td></tr>
+                            <tr><td>(che) noi</td><td><strong>abbiamo</strong></td><td><strong>siamo</strong></td></tr>
+                            <tr><td>(che) voi</td><td><strong>abbiate</strong></td><td><strong>siate</strong></td></tr>
+                            <tr><td>(che) loro</td><td><strong>abbiano</strong></td><td><strong>siano</strong></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="text-sm italic mb-4"><strong>Recuerda:</strong> La elección del auxiliar (<em>essere/avere</em>) y las reglas de concordancia del participio son <strong>exactamente las mismas</strong> que en el Passato Prossimo.</p>
+
+                <h5 class="font-bold mb-2">Congiuntivo Presente vs Passato</h5>
+                <div class="overflow-x-auto">
+                    <table class="text-sm">
+                        <thead><tr><th>Tiempo Verbal</th><th>Uso</th><th>Ejemplo + Audio</th></tr></thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Congiuntivo Presente</strong></td>
+                                <td>La acción subordinada es <strong>contemporánea o futura</strong> respecto a la principal.</td>
+                                <td><em>Penso che Marco <strong>sia</strong> a casa adesso.</em> <button class="audio-btn" onclick="playAudio('Penso che Marco sia a casa adesso.')">🔊</button> <span class="traduccion-pequena">(Pienso que Marco está en casa ahora.)</span></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Congiuntivo Passato</strong></td>
+                                <td>La acción subordinada es <strong>anterior</strong> a la principal.</td>
+                                <td><em>Penso che Marco <strong>sia andato</strong> a casa ieri.</em> <button class="audio-btn" onclick="playAudio('Penso che Marco sia andato a casa ieri.')">🔊</button> <span class="traduccion-pequena">(Pienso que Marco fue a casa ayer.)</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. FRASES ESENCIALES (3 COLUMNAS - 40 FRASES) -->
+        <section class="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-gray-100">
+            <h2 class="text-2xl font-bold text-[#005a2c] border-b-2 border-[#CD212A] pb-2 mb-6 uppercase">4. Frases Esenciales para el Día a Día</h2>
+            <div class="overflow-x-auto">
+                <table class="text-sm">
+                    <thead>
+                        <tr>
+                            <th>ITALIANO + ÁUDIO</th>
+                            <th>TRANSCRIÇÃO IPA + SIMPLIFICADA</th>
+                            <th>TRADUCCIÓN</th>
+                        </tr>
+                    </thead>
+                    <tbody id="phrases-container">
+                        <script>
+                            const aula41Phrases = [
+                                ["Credo che l'ufficio anagrafe abbia già chiuso.", "/ˈkre.do ke lufˈfi.tʃo aˈna.ɡra.fe ˈab.bja ˈdʒa ˈkju.zo/", "(CRÊ-do ke luf-FÍ-tcho a-NÁ-gra-fe ÁB-bia djá QUIÚ-zo)", "Creo que la oficina de registro ya ha cerrado."],
+                                ["Spero che tu abbia portato tutti i documenti necessari.", "/ˈspɛ.ro ke tu ˈab.bja porˈta.to ˈtut.ti i do.kuˈmen.ti ne.tʃesˈsa.ri/", "(SPÉ-ro ke tu ÁB-bia por-TÁ-to TÚT-ti i do-cu-MÊN-ti ne-tches-SÁ-ri)", "Espero que hayas traído todos los documentos necesarios."],
+                                ["È possibile che io abbia sbagliato a compilare il modulo.", "/ɛ posˈsi.bi.le ke ˈi.o ˈab.bja zbaʎˈʎa.to a kom.piˈla.re il ˈmɔ.du.lo/", "(É pos-SÍ-bi-le ke Í-o ÁB-bia zba-LHIÁ-to a com-pi-LÁ-re il MÓ-du-lo)", "Es posible que me haya equivocado al rellenar el formulario."],
+                                ["Mi sembra che il funzionario non sia stato molto gentile.", "/mi ˈsem.bra ke il fun.tsjoˈna.rjo non ˈsi.a ˈsta.to ˈmol.to dʒenˈti.le/", "(Mi SÊM-bra ke il fun-tsio-NÁ-rio non SÍ-a STÁ-to MÓL-to djen-TÍ-le)", "Me parece que el funcionario no ha sido muy amable."],
+                                ["Temo che loro non abbiano ricevuto la mia domanda.", "/ˈtɛ.mo ke ˈlo.ro non ˈab.bja.no ri.tʃeˈvu.to la ˈmi.a doˈman.da/", "(TÉ-mo ke LÔ-ro non ÁB-bia-no ri-tche-VÚ-to la MÍ-a do-MÁN-da)", "Temo que no hayan recibido mi solicitud."],
+                                ["Penso che voi siate stati molto pazienti in quella fila.", "/ˈpɛn.so ke voi ˈsja.te ˈsta.ti ˈmol.to patˈtsjɛn.ti in ˈkwel.la ˈfi.la/", "(PÊN-so ke vói SIÁ-te STÁ-ti MÓL-to pa-TSIÊN-ti in QUÉL-la FÍ-la)", "Pienso que habéis sido muy pacientes en esa cola."],
+                                ["È strano che l'ufficio postale abbia chiuso prima.", "/ɛ ˈstra.no ke lufˈfi.tʃo poˈsta.le ˈab.bja ˈkju.zo ˈpri.ma/", "(É STRÁ-no ke luf-FÍ-tcho pos-TÁ-le ÁB-bia QUIÚ-zo PRÍ-ma)", "Es extraño que la oficina de correos haya cerrado antes."],
+                                ["Dubito che lui abbia detto la verità.", "/ˈdu.bi.to ke ˈlu.i ˈab.bja ˈdet.to la ve.riˈta/", "(DÚ-bi-to ke LÚ-i ÁB-bia DÉT-to la ve-ri-TÁ)", "Dudo que él haya dicho la verdad."],
+                                ["Mi dispiace che tu abbia dovuto aspettare tanto.", "/mi diˈspja.tʃe ke tu ˈab.bja doˈvu.to a.spetˈta.re ˈtan.to/", "(Mi dis-PIÁ-tche ke tu ÁB-bia do-VÚ-to as-pet-TÁ-re TÁN-to)", "Siento que hayas tenido que esperar tanto."],
+                                ["È il documento più importante che io abbia mai firmato.", "/ɛ il do.kuˈmen.to ˈpju im.porˈtan.te ke ˈi.o ˈab.bja ˈmai firˈma.to/", "(É il do-cu-MÊN-to piú im-por-TÁN-te ke Í-o ÁB-bia mái fir-MÁ-to)", "Es el documento más importante que he firmado nunca."],
+                                ["Nonostante siamo partiti in ritardo, siamo arrivati in tempo.", "/no.noˈstan.te ˈsja.mo parˈti.ti in riˈtar.do ˈsja.mo ar.riˈva.ti in ˈtɛm.po/", "(No-nos-TÁN-te SIÁ-mo par-TÍ-ti in ri-TÁR-do, SIÁ-mo ar-ri-VÁ-ti in TÊM-po)", "A pesar de que salimos tarde, llegamos a tiempo."],
+                                ["È incredibile che loro abbiano finito la pratica in un solo giorno.", "/ɛ in.kreˈdi.bi.le ke ˈlo.ro ˈab.bja.no fiˈni.to la ˈpra.ti.ka in un ˈso.lo ˈdʒor.no/", "(É in-cre-DÍ-bi-le ke LÔ-ro ÁB-bia-no fi-NÍ-to la PRÁ-ti-ca in un SÔ-lo DJÓR-no)", "Es increíble que hayan terminado el trámite en un solo día."],
+                                ["Non sono sicuro che lui sia stato sincero.", "/non ˈso.no siˈku.ro ke ˈlu.i ˈsi.a ˈsta.to sinˈtʃɛ.ro/", "(Non SÔ-no si-CÚ-ro ke LÚ-i SÍ-a STÁ-to sin-TCHÉ-ro)", "No estoy seguro de que haya sido sincero."],
+                                ["Credi che io abbia detto la cosa sbagliata?", "/ˈkre.di ke ˈi.o ˈab.bja ˈdet.to la ˈkɔ.za zbaʎˈʎa.ta/", "(CRÊ-di ke Í-o ÁB-bia DÉT-to la CÓ-za zba-LHIÁ-ta?)", "¿Crees que he dicho lo incorrecto?"],
+                                ["È un peccato che non siate potuti venire.", "/ɛ um pekˈka.to ke non ˈsja.te poˈtu.ti veˈni.re/", "(É um pek-KÁ-to ke non SIÁ-te po-TÚ-ti ve-NÍ-re)", "Es una pena que no hayáis podido venir."],
+                                ["Immagino che tu abbia avuto molto da fare.", "/imˈma.dʒi.no ke tu ˈab.bja aˈvu.to ˈmol.to da ˈfa.re/", "(Im-MÁ-dji-no ke tu ÁB-bia a-VÚ-to MÓL-to da FÁ-re)", "Imagino que hayas tenido mucho que hacer."],
+                                ["Mi hanno chiesto se avessi già il codice fiscale.", "/mi ˈan.no ˈkjɛ.sto se aˈves.si ˈdʒa il ˈkɔ.di.tʃe fiˈska.le/", "(Mi ÁN-no QUIÊS-to se a-VÉS-si djá il CÓ-di-tche fis-CÁ-le)", "Me preguntaron si ya tenía el código fiscal."],
+                                ["Ho risposto che non lo avevo ancora richiesto.", "/ɔ riˈspo.sto ke non lo aˈve.vo anˈko.ra riˈkjɛ.sto/", "(Ó ris-PÔS-to ke non lo a-VÊ-vo an-CÔ-ra ri-QUIÊS-to)", "Respondí que aún no lo había solicitado."],
+                                ["È la cosa più difficile che abbiamo mai fatto.", "/ɛ la ˈkɔ.za ˈpju difˈfi.tʃi.le ke abˈbja.mo ˈmai ˈfat.to/", "(É la CÓ-za piú dif-FÍ-tchi-le ke ab-BIÁ-mo mái FÁT-to)", "Es la cosa más difícil que hemos hecho nunca."],
+                                ["Penso che sia stato un errore fidarsi di lui.", "/ˈpɛn.so ke ˈsi.a ˈsta.to un erˈro.re fiˈdar.si di ˈlu.i/", "(PÊN-so ke SÍ-a STÁ-to un er-RÔ-re fi-DÁR-si di LÚ-i)", "Pienso que fue un error confiar en él."],
+                                ["Sono contento che tutto sia andato bene.", "/ˈso.no konˈtɛn.to ke ˈtut.to ˈsi.a anˈda.to ˈbɛ.ne/", "(SÔ-no con-TÊN-to ke TÚT-to SÍ-a an-DÁ-to BÉ-ne)", "Estoy contento de que todo haya ido bien."],
+                                ["Non è giusto che loro abbiano ottenuto il permesso e noi no.", "/non ɛ ˈdʒu.sto ke ˈlo.ro ˈab.bja.no ot.teˈnu.to il perˈmes.so e noi nɔ/", "(Non é DJÚS-to ke LÔ-ro ÁB-bia-no ot-te-NÚ-to il per-MÉS-so e nói nó)", "No es justo que ellos hayan obtenido el permiso y nosotros no."],
+                                ["Suppongo che tu abbia già presentato la domanda.", "/supˈpoŋ.ɡo ke tu ˈab.bja ˈdʒa pre.zenˈta.to la doˈman.da/", "(Sup-PÔN-go ke tu ÁB-bia djá pre-zen-TÁ-to la do-MÁN-da)", "Supongo que ya has presentado la solicitud."],
+                                ["È il certificato più difficile che io abbia mai richiesto.", "/ɛ il tʃer.ti.fiˈka.to ˈpju difˈfi.tʃi.le ke ˈi.o ˈab.bja ˈmai riˈkjɛ.sto/", "(É il tcher-ti-fi-CÁ-to piú dif-FÍ-tchi-le ke Í-o ÁB-bia mái ri-QUIÊS-to)", "Es el certificado más difícil que he solicitado nunca."],
+                                ["Mi auguro che Lei abbia passato un buon fine settimana.", "/mi auˈɡu.ro ke ˈlɛi ˈab.bja pasˈsa.to um bwɔn ˈfi.ne set.tiˈma.na/", "(Mi au-GÚ-ro ke Léi ÁB-bia pas-SÁ-to um buón FÍ-ne set-ti-MÁ-na)", "Deseo que Usted haya pasado un buen fin de semana."],
+                                ["Credo che ci sia stato un malinteso.", "/ˈkre.do ke tʃi ˈsi.a ˈsta.to um ma.linˈte.zo/", "(CRÊ-do ke tchi SÍ-a STÁ-to um ma-lin-TÊ-zo)", "Creo que ha habido un malentendido."],
+                                ["È incredibile che tu non abbia ancora imparato la regola.", "/ɛ in.kreˈdi.bi.le ke tu non ˈab.bja anˈko.ra im.paˈra.to la ˈrɛ.ɡo.la/", "(É in-cre-DÍ-bi-le ke tu non ÁB-bia an-CÔ-ra im-pa-RÁ-to la RÉ-go-le)", "Es increíble que aún no hayas aprendido la regla."],
+                                ["È l'unica volta che io sia arrivato in ritardo.", "/ɛ ˈlu.ni.ka ˈvɔl.ta ke ˈi.o ˈsi.a ar.riˈva.to in riˈtar.do/", "(É LÚ-ni-ca VÓL-ta ke Í-o SÍ-a ar-ri-VÁ-to in ri-TÁR-do)", "Es la única vez que he llegado tarde."],
+                                ["Sembra che non abbiano capito le istruzioni.", "/ˈsem.bra ke non ˈab.bja.no kaˈpi.to le i.strutˈtsjo.ni/", "(SÊM-bra ke non ÁB-bia-no ca-PÍ-to le is-tru-TSIÔ-ni)", "Parece que no han entendido las instrucciones."],
+                                ["Sebbene abbia studiato, non ha passato l'esame.", "/sebˈbɛ.ne ˈab.bja stuˈdja.to non a pasˈsa.to leˈza.me/", "(Seb-BÉ-ne ÁB-bia stu-DIÁ-to, non á pas-SÁ-to le-ZÁ-me)", "Aunque haya estudiado, no ha aprobado el examen."],
+                                ["Ho paura che ci siamo persi.", "/ɔ paˈu.ra ke tʃi ˈsja.mo ˈpɛr.si/", "(Ó pa-Ú-ra ke tchi SIÁ-mo PÉR-si)", "Tengo miedo de que nos hayamos perdido."],
+                                ["È necessario che voi abbiate compilato tutto.", "/ɛ ne.tʃesˈsa.rjo ke voi abˈbja.te kom.piˈla.to ˈtut.to/", "(É ne-tches-SÁ-rio ke vói ab-BIÁ-te com-pi-LÁ-to TÚT-to)", "Es necesario que hayáis rellenado todo."],
+                                ["Voglio che tu mi dica cosa è successo.", "/ˈvɔʎ.ʎo ke tu mi ˈdi.ka ˈkɔ.za ɛ sutˈtʃɛs.so/", "(VÓ-lho ke tu mi DÍ-ca CÓ-za é su-TCHÊS-so)", "Quiero que me digas qué ha pasado."],
+                                ["È improbabile che abbiano già finito.", "/ɛ im.proˈba.bi.le ke ˈab.bja.no ˈdʒa fiˈni.to/", "(É im-pro-BÁ-bi-le ke ÁB-bia-no djá fi-NÍ-to)", "Es improbable que ya hayan terminado."],
+                                ["Spero che la mia pratica sia stata approvata.", "/ˈspɛ.ro ke la ˈmi.a ˈpra.ti.ka ˈsi.a ˈsta.ta ap.proˈva.ta/", "(SPÉ-ro ke la MÍ-a PRÁ-ti-ca SÍ-a STÁ-ta ap-pro-VÁ-ta)", "Espero que mi trámite haya sido aprobado."],
+                                ["Immagino che il documento sia scaduto.", "/imˈma.dʒi.no ke il do.kuˈmen.to ˈsi.a skaˈdu.to/", "(Im-MÁ-dji-no ke il do-cu-MÊN-to SÍ-a sca-DÚ-to)", "Imagino que el documento haya caducado."],
+                                ["Non è certo che lui abbia superato l'esame.", "/non ɛ ˈtʃɛr.to ke ˈlu.i ˈab.bja su.peˈra.to leˈza.me/", "(Non é TCHÉR-to ke LÚ-i ÁB-bia su-pe-RÁ-to le-ZÁ-me)", "No es seguro que él haya aprobado el examen."],
+                                ["Che peccato che voi non siate venuti!", "/ke pekˈka.to ke voi non ˈsja.te veˈnu.ti/", "(Ke pek-KÁ-to ke vói non SIÁ-te ve-NÚ-ti!)", "¡Qué pena que no hayáis venido!"],
+                                ["L'importante è che noi abbiamo fatto del nostro meglio.", "/lim.porˈtan.te ɛ ke noi abˈbja.mo ˈfat.to del ˈnɔ.stro ˈmɛʎ.ʎo/", "(Lim-por-TÁN-te é ke nói ab-BIÁ-mo FÁT-to del NÓS-tro MÉ-lho)", "Lo importante es que hayamos hecho lo mejor posible."],
+                                ["È l'unica persona che mi abbia mai capito.", "/ɛ ˈlu.ni.ka perˈso.na ke mi ˈab.bja ˈmai kaˈpi.to/", "(É LÚ-ni-ca per-SÔ-na ke mi ÁB-bia mái ca-PÍ-to)", "Es la única persona que me ha entendido alguna vez."]
+                            ];
+
+                            const phraseTbody = document.getElementById('phrases-container');
+                            aula41Phrases.forEach((p, i) => {
+                                const row = document.createElement('tr');
+                                row.innerHTML = `
+                                    <td class="font-medium">
+                                        <div class="flex items-center gap-2">
+                                            <span>${i+1}. ${p[0]}</span>
+                                            <button class="audio-btn" onclick="playAudio('${p[0]}')">🔊</button>
+                                        </div>
+                                    </td>
+                                    <td>
+                                        <span class="ipa">${p[1]}</span>
+                                        <span class="pronuncia-guia">${p[2]}</span>
+                                    </td>
+                                    <td class="text-gray-600 text-sm">${p[3]}</td>
+                                `;
+                                phraseTbody.appendChild(row);
+                            });
+                        </script>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- 5. TEXTO PARA ANÁLISIS -->
+        <section class="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-gray-100">
+            <h2 class="text-2xl font-bold text-[#005a2c] border-b-2 border-[#CD212A] pb-2 mb-6 text-center md:text-left">5. Texto para Análisis: Il Permesso di Soggiorno</h2>
+            <div class="space-y-4 text-gray-700 leading-relaxed text-justify text-sm">
+                <p><strong>Lectura en Italiano:</strong></p>
+                <p class="bg-gray-50 p-4 rounded-lg italic border-l-4 border-[#008C45]">
+                    Ottenere il primo permesso di soggiorno in Italia è una vera avventura burocratica. Ricordo ancora la mia esperienza. Sono andato in Questura per presentare la domanda. Credevo di aver portato tutti i documenti necessari, ma il funzionario mi ha detto che ne mancava uno. Ero molto preoccupato. Temevo che avessero respinto la mia pratica solo per un foglio. Sono dovuto tornare a casa a prenderlo. È incredibile che io abbia perso mezza giornata per un solo certificato! Quando finalmente sono tornato allo sportello, ho sperato che l'impiegato non fosse andato in pausa pranzo. Per fortuna era ancora lì. Penso che sia stato comprensivo perché ha visto la mia faccia stanca. Nonostante la procedura sia stata complicata, sono felice che tutto sia andato a buon fine.
+                </p>
+                <div class="mt-6">
+                    <p class="font-bold">Pregunta: ¿Por qué el narrador tuvo que volver a casa?</p>
+                    <ol class="list-[upper-alpha] list-inside mt-2 space-y-1">
+                        <li>Perché l'ufficio aveva chiuso per la pausa pranzo.</li>
+                        <li>Perché aveva dimenticato un documento necessario per la pratica.</li>
+                        <li>Perché il funzionario non era gentile e non voleva aiutarlo.</li>
+                    </ol>
+                    <p class="mt-4"><strong>Respuesta:</strong> <span class="gabarito-oculto">Respuesta correcta: B</span></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. EJERCICIOS DE FIJACIÓN -->
+        <section class="bg-[#f4f9ff] p-6 md:p-8 rounded-xl border border-[#d1e3ff]">
+            <h2 class="text-2xl font-bold text-[#005a2c] mb-6 flex items-center uppercase">📝 6. Ejercicios de Fijación</h2>
+            <ol class="space-y-6">
+                <li>1. Completa la frase: "Spero che tu (ricevere) _________ il mio regalo." -> <span class="gabarito-oculto">abbia ricevuto</span></li>
+                <li>2. Elige la forma correcta: "Penso che loro (hanno fatto / abbiano fatto) un ottimo lavoro." -> <span class="gabarito-oculto">abbiano fatto</span></li>
+                <li>3. Completa la frase: "È strano che lui non (arrivare) _________ ancora." -> <span class="gabarito-oculto">sia ancora arrivato</span></li>
+                <li>4. Traduce al italiano: "Creo que ella ya se ha ido." -> <span class="gabarito-oculto">Credo che lei sia già partita.</span></li>
+                <li>5. Completa la frase: "Mi dispiace che voi (aspettare) _________ tanto." -> <span class="gabarito-oculto">abbiate aspettato</span></li>
+                <li>6. Elige la forma correcta: "Non sono sicuro che io (ho capito / abbia capito) tutto." -> <span class="gabarito-oculto">abbia capito</span></li>
+                <li>7. Traduce al italiano: "Tengo miedo de que nos hayamos equivocado." -> <span class="gabarito-oculto">Ho paura che noi abbiamo sbagliato.</span></li>
+                <li>8. Completa la frase: "Immagino che tu (essere) _________ molto stanca ieri." -> <span class="gabarito-oculto">sia stata</span></li>
+                <li>9. Elige la forma correcta: "È il miglior libro che io (ho letto / abbia mai letto)." -> <span class="gabarito-oculto">abbia mai letto</span></li>
+                <li>10. Traduce al italiano: "Es posible que ellos no hayan visto tu e-mail." -> <span class="gabarito-oculto">È possibile che loro non abbiano visto la tua e-mail.</span></li>
+            </ol>
+        </section>
+
+        <!-- 7. SISTEMA DE AUDIO -->
+        <section class="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-gray-100">
+            <h2 class="text-2xl font-bold text-[#005a2c] border-b-2 border-[#CD212A] pb-2 mb-6 uppercase">7. Sistema de Audio y Práctica</h2>
+            <p class="text-gray-700">Utiliza los botones de audio 🔊 en cada sección para escuchar la pronunciación nativa. Recuerda que la repetición activa es fundamental. <em>¡Ascolta e ripeti! <span class="traduccion-pequena">(¡Escucha y repite!)</span></em></p>
+        </section>
+
+        <!-- 8. PRONUNCIACIÓN -->
+        <section class="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-gray-100">
+            <h2 class="text-2xl font-bold text-[#005a2c] border-b-2 border-[#CD212A] pb-2 mb-6 uppercase">8. Pronunciación: Las Vocales Finales de los Participios</h2>
+            <div class="nota-dica">
+                <p>Ahora que estás usando tiempos compuestos con el auxiliar `essere` en varios modos (Passato Prossimo, Trapassato, Condizionale Composto, Congiuntivo Passato), la concordancia del participio se vuelve omnipresente. Un punto crucial es pronunciar claramente la vocal final del participio.</p>
+                <ul class="list-disc list-inside mt-4 text-sm space-y-2">
+                    <li>`stato` (STÁ-t<strong>o</strong>)</li>
+                    <li>`stata` (STÁ-t<strong>a</strong>)</li>
+                    <li>`stati` (STÁ-t<strong>i</strong>)</li>
+                    <li>`state` (STÁ-t<strong>e</strong>)</li>
+                </ul>
+                <p class="mt-4 text-sm">La diferencia entre `lui è stato` y `lei è stata` está solo en esa vocal final. En español tendemos a neutralizar estas vocales, pero en italiano deben pronunciarse de forma clara y distinta. Practica diciendo las cuatro formas en secuencia para entrenar tu articulación.</p>
+            </div>
+        </section>
+
+        <!-- 9. EXPRESIONES CULTURALES -->
+        <section class="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-gray-100">
+            <h2 class="text-2xl font-bold text-[#005a2c] border-b-2 border-[#CD212A] pb-2 mb-6 uppercase">9. Expresiones Culturales: La Fila dal Medico</h2>
+            <div class="bloco-cultural text-justify text-sm">
+                <p>Una experiencia casi universal en Italia es la espera en la consulta del "médico de cabecera". A diferencia de muchos países donde las citas tienen una hora precisa, en Italia es muy común que el médico simplemente indique un horario de atención (por ejemplo, "de 15 a 18"). Los pacientes llegan dentro de ese período y esperan su turno, generalmente por orden de llegada. Esto puede llevar a largas esperas en la "sala d'attesa" (sala de espera), que se convierte en un microcosmos de la vida del barrio, donde la gente conversa, intercambia noticias y, por supuesto, chismorrea un poco. Si pides una cita, no te sorprendas si tienes que esperar. Llévate un buen libro y aprovecha para observar un auténtico pedazo de la cultura italiana.</p>
+            </div>
+        </section>
+
+        <!-- 10. RESUMEN -->
+        <section class="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-gray-100">
+            <h2 class="text-2xl font-bold text-[#005a2c] border-b-2 border-[#CD212A] pb-2 mb-6 uppercase">10. Resumen de la Clase 📑</h2>
+            <ul class="list-disc list-inside space-y-2 text-gray-700 text-sm">
+                <li>El <strong>Congiuntivo Passato</strong> se usa para expresar subjetividad (duda, opinión, deseo) sobre una acción <strong>pasada</strong>.</li>
+                <li>Se forma con el <strong>Congiuntivo Presente de ESSERE o AVERE + Participio Pasado</strong>.</li>
+                <li>La acción de la frase con subjuntivo es siempre <strong>anterior</strong> a la acción de la frase principal (ej: <em>Penso ora che tu <strong>abbia studiato</strong> ieri</em>).</li>
+                <li>La elección del auxiliar y la concordancia del participio siguen las mismas reglas del Passato Prossimo.</li>
+            </ul>
+        </section>
+
+        <!-- 11. DESAFÍO -->
+        <section class="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-gray-100 text-center">
+            <h2 class="text-2xl font-bold text-[#005a2c] border-b-2 border-[#CD212A] pb-2 mb-6 uppercase tracking-wider">11. Desafío de la Clase 🚀</h2>
+            <p class="text-gray-700 mb-6 leading-relaxed max-w-3xl mx-auto">
+                Imagina que quedaste en encontrarte con un amigo, pero no apareció. Escribe 3 frases con tus hipótesis sobre lo que puede haber sucedido, usando el Congiuntivo Passato. Usa expresiones diferentes para iniciar cada frase. Ejemplo: <em>"Non è ancora arrivato. Spero che non <strong>abbia avuto</strong> un problema. È possibile che <strong>abbia dimenticato</strong> il nostro appuntamento. Penso che <strong>sia rimasto</strong> bloccato nel traffico."</em>.
+            </p>
+            <div class="text-[#CD212A] font-bold text-3xl mb-2">¡In bocca al lupo!</div>
+        </section>
+
+        <!-- GABARITO FINAL -->
+        <section class="bg-gray-800 text-white p-8 rounded-xl shadow-lg border-t-4 border-[#3498db]">
+            <h2 class="text-xl font-bold text-[#3498db] mb-4 uppercase tracking-widest text-center md:text-left">Solucionario / Gabarito</h2>
+            <div class="gabarito-section text-gray-800 p-4 rounded-md">
+                <h4 class="font-bold mb-2">Sección 5: Texto para Análisis</h4>
+                <p class="mb-4">Respuesta correcta: <strong>B</strong> (Porque había olvidado un documento necesario para el trámite.)</p>
+                <h4 class="font-bold mb-2">Sección 6: Ejercicios de Fijación</h4>
+                <ol class="list-decimal list-inside space-y-1">
+                    <li>abbia ricevuto</li>
+                    <li>abbiano fatto</li>
+                    <li>sia ancora arrivato</li>
+                    <li>Credo che lei sia già partita.</li>
+                    <li>abbiate aspettato</li>
+                    <li>abbia capito</li>
+                    <li>Ho paura che noi abbiamo sbagliato.</li>
+                    <li>sia stata</li>
+                    <li>abbia mai letto</li>
+                    <li>È possibile che loro non abbiano visto la tua e-mail.</li>
+                </ol>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="max-w-6xl mx-auto mt-12 mb-10 text-center text-sm text-gray-500">
+        <a href="https://espaco-liberdade.github.io/ESP-ITA" class="inline-block bg-[#3498db] text-white px-10 py-4 rounded-full font-bold shadow-lg hover:bg-[#2980b9] transition-all transform hover:-translate-y-1 mb-4">
+            Volver al Menú Principal
+        </a>
+        <p>© 2024 Pasaporte Italiano - Clase 41</p>
+    </footer>
+
+    <!-- SCRIPT DE AUDIO -->
+    <script>
+        let voices = [];
+        function loadVoices() {
+            voices = speechSynthesis.getVoices();
+        }
+        if (speechSynthesis.onvoiceschanged !== undefined) {
+            speechSynthesis.onvoiceschanged = loadVoices;
+        }
+        loadVoices();
+
+        function playAudio(text) {
+            speechSynthesis.cancel();
+            const utterance = new SpeechSynthesisUtterance(text);
+            utterance.lang = 'it-IT';
+            utterance.rate = 0.85;
+
+            const voice =
+                voices.find(v => v.lang === 'it-IT' && !v.localService && /Google|Premium|Enhanced|Siri/i.test(v.name)) ||
+                voices.find(v => v.lang === 'it-IT') ||
+                voices.find(v => v.lang.startsWith('it'));
+
+            if (voice) utterance.voice = voice;
+            speechSynthesis.speak(utterance);
+        }
+    </script>
+</body>
+</html>
